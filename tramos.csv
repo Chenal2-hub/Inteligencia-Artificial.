@@ -1,0 +1,39 @@
+linea,origen,destino,tiempo_min
+L1,Talleres,San Bernabé,2
+L1,San Bernabé,Unidad Modelo,2
+L1,Unidad Modelo,Aztlán,2
+L1,Aztlán,Penitenciaría,2
+L1,Penitenciaría,Alfonso Reyes,2
+L1,Alfonso Reyes,Mitras,2
+L1,Mitras,Simón Bolívar,2
+L1,Simón Bolívar,Hospital,2
+L1,Hospital,Edison,2
+L1,Edison,Central,2
+L1,Central,Cuauhtémoc,2
+L1,Cuauhtémoc,Del Golfo,2
+L1,Del Golfo,Félix U. Gómez,2
+L1,Félix U. Gómez,Parque Fundidora,2
+L1,Parque Fundidora,Y Griega,2
+L1,Y Griega,Eloy Cavazos,2
+L1,Eloy Cavazos,Lerdo de Tejada,2
+L1,Lerdo de Tejada,Exposición,2
+L2,Sendero,Santiago Tapia,1
+L2,Santiago Tapia,San Nicolás,2
+L2,San Nicolás,Anáhuac,2
+L2,Anáhuac,Universidad,3
+L2,Universidad,Niños Héroes,2
+L2,Niños Héroes,Regina,2
+L2,Regina,General Anaya,1
+L2,General Anaya,Cuauhtémoc,2
+L2,Cuauhtémoc,Alameda,2
+L2,Alameda,Fundadores,1
+L2,Fundadores,Padre Mier,1
+L2,Padre Mier,General I. Zaragoza,2
+L3,General I. Zaragoza,Santa Lucía,2
+L3,Santa Lucía,Colonia Obrera,1
+L3,Colonia Obrera,Félix U. Gómez,2
+L3,Félix U. Gómez,Metalúrgicos,2
+L3,Metalúrgicos,Colonia Moderna,2
+L3,Colonia Moderna,Ruiz Cortines,1
+L3,Ruiz Cortines,Los Ángeles,2
+L3,Los Ángeles,Hospital Metropolitano,2
